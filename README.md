@@ -8,18 +8,18 @@ En esta actividad se estudian los fundamentos de la lógica matemática, incluye
 
 A continuación, se presenta el desarrollo de los ejercicios de lógica matemática utilizando Python. Se incluyen explicaciones de su funcionamiento y los resultados obtenidos mediante Google Colab.
 
-## 1. Repositorio de GitHub de Lógica Matemática
+## 1. Repositorio de GitHub
 
-En este repositorio se encuentra el código fuente y los archivos correspondientes a la actividad.
+En el siguiente repositorio se encuentran los archivos desarrollados para la actividad, incluyendo el código fuente en Python y el cuaderno de Jupyter.
 
-- **Consultar el código en Python:** [Archivo .py](URL_DEL_ARCHIVO_PY)
-- **Consultar el cuaderno de Jupyter:** [Archivo .ipynb](URL_DEL_ARCHIVO_IPYNB)
+- **Código en Python (.py):** [Consultar archivo](https://github.com/dhernandez007tech-arch/logica-matematica/blob/main/apuntes_de_logica_con_python_completo.py)
+- **Cuaderno de Jupyter (.ipynb):** [Consultar archivo](https://github.com/dhernandez007tech-arch/logica-matematica/blob/main/Apuntes_de_Logica_con_python_COMPLETO.ipynb)
 
 ## 2. Código en Google Colab
 
-Abre el cuaderno en Google Colab para consultar, editar y ejecutar los ejercicios desarrollados en Python.
+El cuaderno permite consultar y ejecutar los ejercicios desarrollados durante la actividad.
 
-- [Abrir actividad en Google Colab](https://colab.research.google.com/drive/1rjlE1yzmE5uAGfh8FjUP6uy3k6uf1q-W)
+**[Abrir actividad en Google Colab](https://colab.research.google.com/drive/1rjlE1yzmE5uAGfh8FjUP6uy3k6uf1q-W#scrollTo=73872622)**
 
 ## 3. Portafolio académico
 
