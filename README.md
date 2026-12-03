@@ -25,7 +25,7 @@ El cuaderno permite consultar y ejecutar los ejercicios desarrollados durante la
 
 Consulta el apartado de Lógica Matemática dentro de mi portafolio académico, donde se presenta la descripción de la actividad y su desarrollo.
 
-- [Regresar al portafolio académico — Lógica Matemática](https://dhernandez007tech-arch.github.io/Portafolio-Academico-Pensamiento-de-Ingenieria/logica-matematica/)
+- [Regresar al portafolio académico — Lógica Matemática]([https://dhernandez007tech-arch.github.io/Portafolio-Academico-Pensamiento-de-Ingenieria/logica-matematica/])
 
 ---
 
